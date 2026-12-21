@@ -8,7 +8,6 @@ import {
   CheckCircle2,
   AlertTriangle,
   ArrowRight,
-  Phone,
   Flame,
   Thermometer,
   Droplet,
@@ -263,9 +262,6 @@ export default function HomePage() {
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" icon={ArrowRight}>
               Get Matched
-            </Button>
-            <Button href="tel:+18449675247" size="lg" variant="outline" icon={Phone}>
-              Call 844-967-5247
             </Button>
           </div>
         </FadeIn>
