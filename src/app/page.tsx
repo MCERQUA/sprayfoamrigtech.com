@@ -227,8 +227,8 @@ export default function HomePage() {
           </StaggerItem>
           <StaggerItem className="text-center">
             <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground font-heading text-xl font-semibold">2</div>
-            <h3 className="mt-4 font-heading text-lg font-semibold text-foreground">Matched With a Well-Equipped, Insured Contractor</h3>
-            <p className="mt-2 text-sm text-muted-foreground leading-relaxed">From CCA&apos;s vetted spray-foam-contractor network.</p>
+            <h3 className="mt-4 font-heading text-lg font-semibold text-foreground">Matched With an Independent Contractor</h3>
+            <p className="mt-2 text-sm text-muted-foreground leading-relaxed">From CCA&apos;s spray foam contractor network.</p>
           </StaggerItem>
           <StaggerItem className="text-center">
             <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground font-heading text-xl font-semibold">3</div>
@@ -256,8 +256,7 @@ export default function HomePage() {
             Ready for a Job Done Right?
           </h2>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            Tell us about your project and we&apos;ll match you with a vetted, insured spray foam
-            contractor who takes their equipment seriously — no cost, no obligation.
+            Tell us about your project and we&apos;ll match you with an independent spray foam contractor — no cost, no obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" icon={ArrowRight}>

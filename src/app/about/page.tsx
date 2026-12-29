@@ -79,10 +79,10 @@ export default function AboutPage() {
             </FadeIn>
             <FadeIn delay={0.15} className="text-center">
               <Handshake className="mx-auto h-9 w-9 text-pine" />
-              <h3 className="mt-3 font-heading font-semibold text-foreground">Real Accountability</h3>
+              <h3 className="mt-3 font-heading font-semibold text-foreground">Independent Contractors</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                Contractors in our matching network already carry verified licensing and
-                insurance documentation.
+                CCA can put you in touch with an independent contractor. Who you hire stays your
+                decision.
               </p>
             </FadeIn>
           </div>
@@ -100,8 +100,8 @@ export default function AboutPage() {
               Get Matched
             </a>
             , our team — licensed insurance professionals who review contractor coverage for a
-            living — connects you with a spray foam contractor from CCA&apos;s network whose
-            license and insurance documentation we&apos;ve already reviewed. You&apos;re never
+            living — connects you with an independent spray foam contractor from CCA&apos;s
+            network. You&apos;re never
             obligated to hire anyone we introduce you to.
           </p>
         </FadeIn>

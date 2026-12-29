@@ -7,15 +7,15 @@ import { LeadForm } from "@/components/forms/LeadForm";
 import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Get Matched With a Well-Equipped, Insured Spray Foam Contractor",
+  title: "Get Matched With an Independent Spray Foam Contractor",
   description:
-    "Tell us about your project. We'll connect you with a licensed, insured spray foam contractor from the Contractors Choice Agency network who maintains their equipment.",
+    "Tell us about your project. We'll connect you with an independent spray foam contractor from the Contractors Choice Agency network.",
   alternates: { canonical: "/get-matched" },
 };
 
 const STEPS = [
   { title: "You Submit", description: "A few quick details about your project and location." },
-  { title: "CCA Reviews & Matches", description: "We match you with a vetted, insured spray foam contractor from our network." },
+  { title: "CCA Reviews & Matches", description: "We match you with an independent spray foam contractor from our network." },
   { title: "The Contractor Contacts You", description: "You decide whether to move forward — no pressure, no obligation." },
 ];
 
@@ -28,11 +28,11 @@ export default function GetMatchedPage() {
             <Gauge className="h-4 w-4 text-accent" /> Free. No obligation.
           </span>
           <h1 className="mt-6 font-heading text-4xl sm:text-5xl font-semibold text-charcoal-foreground uppercase tracking-wide">
-            Get Matched With a Well-Equipped, Insured Spray Foam Contractor
+            Get Matched With an Independent Spray Foam Contractor
           </h1>
           <p className="mt-5 text-charcoal-foreground/80 leading-relaxed normal-case">
-            Every contractor in our network is licensed and insured — and increasingly, that
-            means well-maintained equipment too.
+            We can put you in touch with an independent contractor from our network. Before you
+            hire, ask how they maintain their equipment.
           </p>
         </FadeIn>
       </Section>
@@ -64,10 +64,10 @@ export default function GetMatchedPage() {
         <FadeIn className="mx-auto max-w-2xl text-center">
           <ul className="inline-flex flex-col gap-2 text-left">
             <li className="flex items-center gap-2 text-sm text-foreground">
-              <CheckCircle2 className="h-4 w-4 text-pine shrink-0" /> License verified before you ever hear from them
+              <CheckCircle2 className="h-4 w-4 text-pine shrink-0" /> An independent spray foam contractor contacts you
             </li>
             <li className="flex items-center gap-2 text-sm text-foreground">
-              <CheckCircle2 className="h-4 w-4 text-pine shrink-0" /> General liability &amp; workers&apos; comp confirmed
+              <CheckCircle2 className="h-4 w-4 text-pine shrink-0" /> Ask to see their license and proof of insurance
             </li>
             <li className="flex items-center gap-2 text-sm text-foreground">
               <CheckCircle2 className="h-4 w-4 text-pine shrink-0" /> You still make the final call — no obligation to hire

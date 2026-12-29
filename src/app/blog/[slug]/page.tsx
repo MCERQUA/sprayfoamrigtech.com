@@ -106,7 +106,7 @@ export default async function BlogPostPage({
             Ready for a job done right?
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Get matched with a vetted, insured spray foam contractor — free, no obligation.
+            Get matched with an independent spray foam contractor — free, no obligation.
           </p>
           <Button href="/get-matched" className="mt-5" icon={ArrowRight}>
             Get Matched
