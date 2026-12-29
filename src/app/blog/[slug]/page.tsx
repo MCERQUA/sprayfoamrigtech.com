@@ -103,7 +103,7 @@ export default async function BlogPostPage({
 
         <FadeIn className="mx-auto mt-14 max-w-3xl rounded-2xl bg-accent/15 p-8 text-center">
           <h2 className="font-heading text-xl font-semibold text-foreground">
-            Ready for a job done right?
+            Tell us about your project
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
             Get matched with an independent spray foam contractor — free, no obligation.

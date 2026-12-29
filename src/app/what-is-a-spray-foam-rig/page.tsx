@@ -206,7 +206,7 @@ export default function WhatIsARigPage() {
             Work With a Contractor Who Knows Their Equipment
           </h2>
           <Button href="/get-matched" size="lg" className="mt-6" icon={ArrowRight}>
-            Get Matched with a Well-Equipped Contractor
+            Get Matched with an Independent Contractor
           </Button>
         </FadeIn>
       </Section>

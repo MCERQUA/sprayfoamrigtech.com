@@ -118,7 +118,7 @@ export default function HomePage() {
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
               <Button href="/get-matched" size="lg" variant="secondary">
-                Get Matched with a Well-Equipped Contractor <ArrowRight className="h-4 w-4" />
+                Get Matched with an Independent Contractor <ArrowRight className="h-4 w-4" />
               </Button>
               <Button
                 href="/what-is-a-spray-foam-rig"
@@ -253,10 +253,10 @@ export default function HomePage() {
         <FadeIn className="mx-auto max-w-2xl">
           <ShieldCheck className="mx-auto h-10 w-10 text-primary" />
           <h2 className="mt-4 font-heading text-3xl sm:text-4xl font-semibold text-foreground uppercase tracking-wide">
-            Ready for a Job Done Right?
+            Tell us about your project
           </h2>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            Tell us about your project and we&apos;ll match you with an independent spray foam contractor — no cost, no obligation.
+            We&apos;ll match you with an independent spray foam contractor — no cost, no obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" icon={ArrowRight}>

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 const STEPS = [
   { title: "You Submit", description: "A few quick details about your project and location." },
-  { title: "CCA Reviews & Matches", description: "We match you with an independent spray foam contractor from our network." },
+  { title: "We Match You", description: "CCA connects you with an independent spray foam contractor from our network." },
   { title: "The Contractor Contacts You", description: "You decide whether to move forward — no pressure, no obligation." },
 ];
 

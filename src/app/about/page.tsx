@@ -110,10 +110,10 @@ export default function AboutPage() {
       <Section band="charcoal" className="text-center">
         <FadeIn className="mx-auto max-w-xl">
           <h2 className="font-heading text-2xl sm:text-3xl font-semibold text-charcoal-foreground uppercase tracking-wide">
-            Ready for a job done right?
+            Tell us about your project
           </h2>
           <Button href="/get-matched" variant="secondary" size="lg" className="mt-6" icon={ArrowRight}>
-            Get Matched with a Well-Equipped Contractor
+            Get Matched with an Independent Contractor
           </Button>
         </FadeIn>
       </Section>

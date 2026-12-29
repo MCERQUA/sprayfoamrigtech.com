@@ -177,7 +177,7 @@ export default function WhyQualityMattersPage() {
             Work With a Contractor Who Takes Their Equipment Seriously
           </h2>
           <Button href="/get-matched" size="lg" className="mt-6" icon={ArrowRight}>
-            Get Matched with a Well-Equipped Contractor
+            Get Matched with an Independent Contractor
           </Button>
         </FadeIn>
       </Section>
